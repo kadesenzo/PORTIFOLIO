@@ -18,8 +18,8 @@ export interface CourseItem {
 }
 
 export const PROFILE = {
-  fullName: 'Kamylly Victória Ramos Kades',
-  shortName: 'Kamylly Kades',
+  fullName: 'Kamilly Victória Ramos Kades',
+  shortName: 'Kamilly Kades',
   initials: 'KV',
   photoUrl: '/assets/aistudio/WhatsApp_Image_2027-01-01_at_14.39.50_674226da.jpeg',
   subtitle: 'Profissional Administrativa | Futura estudante de Fisioterapia',
